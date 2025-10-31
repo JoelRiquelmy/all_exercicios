@@ -1,6 +1,6 @@
 :root {
     --header-color: #e08eeb;
-    --bg-color: #eee;
+    --bg-color: #d1d1d1;
 }
 
 * {
@@ -75,5 +75,4 @@ a:hover {
 .numbers-item h4 {
     font-size: .3em;
 }
-
 
